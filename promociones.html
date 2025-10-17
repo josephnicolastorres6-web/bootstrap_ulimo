@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promociones - Teléfonos Pro</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+    .navbar {
+      background-color: #111;
+    }
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+    }
+    .nav-link:hover {
+      color: #0dcaf0 !important;
+    }
+    .promo-section {
+      padding: 80px 0;
+    }
+    .promo-card {
+      background-color: #111;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(255,255,255,0.05);
+      transition: 0.3s;
+    }
+    .promo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(13,202,240,0.3);
+    }
+    .promo-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .promo-info {
+      padding: 20px;
+    }
+    .btn-custom {
+      background-color: #0dcaf0;
+      color: #000;
+      font-weight: bold;
+      border: none;
+      transition: 0.3s;
+    }
+    .btn-custom:hover {
+      background-color: #fff;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-phone"></i> Teléfonos Pro</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+               <li class="nav-item"><a class="nav-link active" href="contactos.html">Contactos</a></li>
+          <li class="nav-item"><a class="nav-link" href="agenda.html">Agenda</a></li>
+          <li class="nav-item"><a class="nav-link active" href="promociones.html">Promociones</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PROMOCIONES -->
+  <section class="promo-section text-center">
+    <div class="container">
+      <h2 class="mb-4">Promociones Especiales</h2>
+      <p class="mb-5">Aprovecha nuestras ofertas limitadas y obtén los mejores teléfonos al mejor precio.</p>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- Promoción 1 -->
+        <div class="col-md-4">
+          <div class="promo-card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="Promo 1">
+            <div class="promo-info text-start">
+              <h5>iPhone 15 Pro</h5>
+              <p>Descuento del <strong>30%</strong> por tiempo limitado. Incluye funda protectora gratuita.</p>
+              <button class="btn btn-custom w-100">Aprovechar oferta</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promoción 2 -->
+        <div class="col-md-4">
+          <div class="promo-card">
+            <img src="https://hiraoka.com.pe/media/mageplaza/blog/post/g/a/galaxy_zflip5_y_galaxy_z_fold5-precio_y_caracteristicas.jpg" alt="Promo 2">
+            <div class="promo-info text-start">
+              <h5>Samsung Galaxy Z Fold 5</h5>
+              <p>¡Llévalo con un <strong>25% de descuento</strong> y recibe audífonos Galaxy Buds gratis!</p>
+              <button class="btn btn-custom w-100">Ver promoción</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promoción 3 -->
+        <div class="col-md-4">
+          <div class="promo-card">
+            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97" alt="Promo 3">
+            <div class="promo-info text-start">
+              <h5>Xiaomi 13 Ultra</h5>
+              <p>Obtén un <strong>40% de descuento</strong> en la compra anticipada. Solo hasta agotar existencias.</p>
+              <button class="btn btn-custom w-100">Comprar ahora</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER ORIGINAL -->
+  <footer id="footer" class="footer bg-light text-center py-4">
+    <div class="container">
+      <h5 class="text-primary fw-bold mb-3">Síguenos</h5>
+      <p class="text-muted">
+        Conéctate con <strong>Joseph Torres</strong>, tu mejor opción en tecnología móvil.
+        ¡Síguenos para conocer las últimas novedades en teléfonos!
+      </p>
+
+      <div class="social-links mt-3">
+        <a href="https://twitter.com" class="mx-2" target="_blank"><i class="bi bi-twitter"></i></a>
+        <a href="https://facebook.com" class="mx-2" target="_blank"><i class="bi bi-facebook"></i></a>
+        <a href="https://instagram.com" class="mx-2" target="_blank"><i class="bi bi-instagram"></i></a>
+        <a href="https://linkedin.com" class="mx-2" target="_blank"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+      <hr class="my-4">
+
+      <p class="mb-0 text-secondary">
+        &copy; Copyright <strong><span>Joseph Torres</span></strong>. Todos los derechos reservados.
+      </p>
+      <p class="text-muted small">
+        Diseñado con ❤️ por <a href="https://bootstrapmade.com/" target="_blank">BootstrapMade</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+</html>
+git config --global user.name "Joseph Torres"
+git config --global user.email josephnicolastorres6@gmail.com 

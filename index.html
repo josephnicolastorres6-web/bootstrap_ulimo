@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TELEFONOS PRO  - Telefonos Pro</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- Iconos Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    /* 🔹 Estilos para los logos */
+    .brand-logo {
+      max-width: 120px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      border-radius: 10px;
+      background-color: white;
+      padding: 10px;
+      display: inline-block;
+    }
+
+    .brand-logo:hover {
+      transform: scale(1.15);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .bg-white {
+      background-color: #ffffff !important;
+    }
+
+    /* Pequeñas correcciones visuales */
+    .navbar-brand { font-weight: 700; }
+    .card.border-0 .card-body { padding-top: 1rem; }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-danger navbar-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">TELEFONOS PRO </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="agenda.html">Agenda</a></li>
+         <li class="nav-item"><a class="nav-link active" href="promociones.html">Promociones</a></li>
+           <li class="nav-item"><a class="nav-link active" href="contactos.html">Contactos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CARRUSEL (iguales a los que tenías) -->
+  <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active" style="max-height: 500px;">
+        <img src="https://www.apple.com/euro/iphone-16-pro/a/screens_alt/images/overview/product-viewer/iphone-pro/all_colors__fdpduog7urm2_xlarge.jpg"
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item" style="max-height: 500px;">
+        <img src="https://www.apple.com/newsroom/images/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/article/Apple-iPhone-16-Pro-hero-geo-240909_inline.jpg.large.jpg"
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item" style="max-height: 500px;">
+        <img src="https://www.apple.com/newsroom/images/product/iphone/standard/Apple-iPhone-14-Pro-iPhone-14-Pro-Max-hero-220907_Full-Bleed-Image.jpg.medium.jpg"
+          class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- SECCIÓN DE LOGOS DE TELÉFONOS (restaurados y animados) -->
+  <div class="container-fluid bg-white py-4 text-center">
+    <div class="container">
+      <div class="row justify-content-center align-items-center g-4">
+        <!-- Restauré las mismas imágenes que tenías anteriormente -->
+        <div class="col-6 col-md-3">
+          <img src="https://www.almuerzodenegocios.com/wp-content/uploads/2013/05/Logo-Apple-iPhone.jpg" alt="Apple"
+            class="brand-logo">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="https://images.samsung.com/is/image/samsung/assets/global/about-us/brand/logo/256_144_4.png?$512_N_PNG$"
+            alt="Samsung" class="brand-logo">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB2_9U41iYNwoV4T2j2SMSIz2PhHzxlcGocnAOtJXDU2CFctqsIMVlFrruk3ZrAPf9u7M&usqp=CAU"
+            alt="Marca 3" class="brand-logo">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="https://i.blogs.es/4db5d7/xiaomi-logo/650_1200.png" alt="Xiaomi" class="brand-logo">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="container-fluid bg-success-subtle py-4 text-center">
+    <div class="container mt-4">
+      <h2>ACERCA DE</h2>
+      <svg xmlns="http://www.w3.org/2000/svg" width="27" height="34" fill="currentColor" class="bi bi-android"
+        viewBox="0 0 16 16">
+        <path
+          d="M2.76 3.061a.5.5 0 0 1 .679.2l1.283 2.352A8.9 8.9 0 0 1 8 5a8.9 8.9 0 0 1 3.278.613l1.283-2.352a.5.5 0 1 1 .878.478l-1.252 2.295C14.475 7.266 16 9.477 16 12H0c0-2.523 1.525-4.734 3.813-5.966L2.56 3.74a.5.5 0 0 1 .2-.678ZM5 10a1 1 0 1 0 0-2 1 1 0 0 0 0 2m6 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
+      </svg>
+
+      <div class="row mt-3">
+        <div class="col-md-6 text-start">
+          Somos una empresa dedicada a la venta de teléfonos móviles de las mejores marcas del mercado. Nos enfocamos
+          en ofrecer productos de alta calidad, garantizando rendimiento, innovación y precios competitivos. Nuestro
+          compromiso es brindar a cada cliente una experiencia de compra confiable, acompañada de asesoría personalizada
+          y un servicio postventa que asegura su satisfacción total.
+        </div>
+        <div class="col-md-6 text-start">
+          Nuestra misión es ofrecer a nuestros clientes las mejores soluciones en comunicación móvil, proporcionando
+          teléfonos de última generación que combinen tecnología, calidad y accesibilidad. Buscamos mejorar la vida de
+          las personas conectándolas con el mundo, brindando un servicio confiable, atención personalizada y un
+          acompañamiento constante antes y después de la compra.
+          <br>
+        </div>
+      </div>
+
+      <div class="text-center mt-3">
+        <button type="button" class="btn btn-outline-success">Buenas tardes</button>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="container mt-5 d-none d-md-block ">
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card border-0">
+     
+          <img
+            src="data:image/jpeg;base64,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"
+            class="card-img-top rounded-circle" alt="Image description"
+            style="width: 150px; height: 150px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">Samsung S23 Plus</h5>
+            <p class="card-text">Tiene pantalla AMOLED de 120 Hz, chip Snapdragon 8 Gen 2, cámara triple de alta calidad y
+              batería duradera con carga rápida.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card border-0">
+          <img src="https://tienda.movistar.com.co/media/catalog/product/i/p/iphone16pronegro1_4.jpg"
+            class="card-img-top rounded-circle" alt="Image description"
+            style="width: 150px; height: 150px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">iPhone 15 Pro</h5>
+            <p class="card-text">El iPhone 15 Pro cuenta con chip A17 Pro, cuerpo de titanio, cámara avanzada de 48 MP y
+              puerto USB-C, ofreciendo gran potencia y eficiencia.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card border-0">
+          <img
+            src="https://www.latercera.com/resizer/v2/NDHVLPEWKJA37FKMA3TOUGJEXI.webp?auth=9010fff2498e581daccc31f56ae53a41c13a74f7784014efb2e524150889d254&smart=true&width=800&height=574&quality=70"
+            class="card-img-top rounded-circle" alt="Image description"
+            style="width: 150px; height: 150px; object-fit: cover;">
+          <div class="card-body">
+            <h5 class="card-title">RedMagic 9 Pro</h5>
+            <p class="card-text">Es un potente teléfono gamer con pantalla AMOLED de 120 Hz, chip Snapdragon 8 Gen 3,
+              batería de 6500 mAh y refrigeración activa para máximo rendimiento.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="container mt-5">
+      <div class="card mb-3 border-0">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img src="https://es.digitaltrends.com/wp-content/uploads/2024/10/iPhone-16-3.jpeg?resize=1200%2C720&p=1"
+              class="img-fluid rounded-start" alt="...">
+          </div>
+          <div class="col-md-6">
+            <div class="card-body">
+              <h5 class="card-title">Teléfonos nuevos</h5>
+              <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional
+                content. This content is a little bit longer.</p>
+              <div class="text-center"><button type="button" class="btn btn-outline-success">Certificate</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container mt-5">
+      <div class="card mb-3 border-0">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img src="https://i.blogs.es/151878/honor-magic7-pro/650_1200.jpeg" class="img-fluid rounded-start" alt="...">
+          </div>
+          <div class="col-md-6">
+            <div class="card-body">
+              <h5 class="card-title">Mejor calidad precio</h5>
+              <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional
+                content. This content is a little bit longer.</p>
+              <div class="text-center"><button type="button" class="btn btn-outline-success">Certificate</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer id="footer" class="footer bg-light text-center py-4">
+
+    <div class="container">
+      <h5 class="text-primary fw-bold mb-3">Síguenos</h5>
+      <p class="text-muted">
+        Conéctate con <strong>Joseph Torres</strong>, tu mejor opción en tecnología móvil.
+        ¡Síguenos para conocer las últimas novedades en teléfonos!
+      </p>
+
+      <div class="social-links mt-3">
+        <a href="https://twitter.com" class="mx-2" target="_blank"><i class="bi bi-twitter"></i></a>
+        <a href="https://facebook.com" class="mx-2" target="_blank"><i class="bi bi-facebook"></i></a>
+        <a href="https://instagram.com" class="mx-2" target="_blank"><i class="bi bi-instagram"></i></a>
+        <a href="https://linkedin.com" class="mx-2" target="_blank"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+      <hr class="my-4">
+
+      <p class="mb-0 text-secondary">
+        &copy; Copyright <strong><span>Joseph Torres</span></strong>. Todos los derechos reservados.
+      </p>
+      <p class="text-muted small">
+        Diseñado con ❤️ por <a href="https://bootstrapmade.com/" target="_blank">BootstrapMade</a>
+      </p>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

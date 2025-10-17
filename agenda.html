@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda - Teléfonos Pro</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+    .navbar {
+      background-color: #111;
+    }
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+    }
+    .nav-link:hover {
+      color: #0dcaf0 !important;
+    }
+    .agenda-section {
+      padding: 80px 0;
+    }
+    .event-card {
+      background-color: #111;
+      border: 1px solid #222;
+      border-radius: 15px;
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.1);
+      transition: 0.3s;
+    }
+    .event-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px rgba(13,202,240,0.4);
+    }
+    .event-date {
+      color: #0dcaf0;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-phone"></i> Teléfonos Pro</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contactos.html">Contactos</a></li>
+        <li class="nav-item"><a class="nav-link active" href="promociones.html">Promociones</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- AGENDA -->
+  <section class="agenda-section text-center">
+    <div class="container">
+      <h2 class="mb-4">Agenda de Eventos</h2>
+      <p class="mb-5">Mantente al tanto de los próximos lanzamientos, ferias y novedades en el mundo de los teléfonos.</p>
+
+      <div class="row justify-content-center">
+
+        <!-- Evento 1 -->
+        <div class="col-md-8">
+          <div class="event-card text-start">
+            <h4 class="event-title">Lanzamiento del nuevo Galaxy X</h4>
+            <p class="event-date"><i class="bi bi-calendar-event"></i> 25 de Octubre de 2025</p>
+            <p>Presentación oficial del nuevo Galaxy X, con cámara IA de última generación y pantalla infinita 8K.</p>
+          </div>
+        </div>
+
+        <!-- Evento 2 -->
+        <div class="col-md-8">
+          <div class="event-card text-start">
+            <h4 class="event-title">Expo Tecnología Bogotá 2025</h4>
+            <p class="event-date"><i class="bi bi-calendar-event"></i> 12 - 15 de Noviembre de 2025</p>
+            <p>Evento nacional con las marcas más importantes de telefonía y accesorios. Visítanos en el pabellón principal.</p>
+          </div>
+        </div>
+
+        <!-- Evento 3 -->
+        <div class="col-md-8">
+          <div class="event-card text-start">
+            <h4 class="event-title">Promoción Black Friday</h4>
+            <p class="event-date"><i class="bi bi-calendar-event"></i> 29 de Noviembre de 2025</p>
+            <p>Ofertas exclusivas en toda nuestra línea de smartphones. Descuentos hasta del 50%.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER ORIGINAL -->
+  <footer id="footer" class="footer bg-light text-center py-4">
+    <div class="container">
+      <h5 class="text-primary fw-bold mb-3">Síguenos</h5>
+      <p class="text-muted">
+        Conéctate con <strong>Joseph Torres</strong>, tu mejor opción en tecnología móvil.
+        ¡Síguenos para conocer las últimas novedades en teléfonos!
+      </p>
+
+      <div class="social-links mt-3">
+        <a href="https://twitter.com" class="mx-2" target="_blank"><i class="bi bi-twitter"></i></a>
+        <a href="https://facebook.com" class="mx-2" target="_blank"><i class="bi bi-facebook"></i></a>
+        <a href="https://instagram.com" class="mx-2" target="_blank"><i class="bi bi-instagram"></i></a>
+        <a href="https://linkedin.com" class="mx-2" target="_blank"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+      <hr class="my-4">
+
+      <p class="mb-0 text-secondary">
+        &copy; Copyright <strong><span>Joseph Torres</span></strong>. Todos los derechos reservados.
+      </p>
+      <p class="text-muted small">
+        Diseñado con ❤️ por <a href="https://bootstrapmade.com/" target="_blank">BootstrapMade</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+</html>
